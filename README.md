@@ -1,3 +1,5 @@
+> **Este repositorio ya no se usa en producción.** Desde noviembre de 2026, QuienEsQuien.Wiki corre desde el monorepo [abrimos-web-apps](https://github.com/Abrimos-info/abrimos-web-apps), carpeta `apps/qqw`, sobre el paquete [@abrimos/web-modules](https://github.com/Abrimos-info/abrimos-web-modules). Los cambios nuevos van allá. Este repo queda como historial.
+
 
 Instalar dependencias:
 ```
